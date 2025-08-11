@@ -1,9 +1,9 @@
 package com.nhsbsa.scenariogenerator.controller;
 
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.nhsbsa.scenariogenerator.model.Scenario;
 import com.nhsbsa.scenariogenerator.model.ScenarioRequestDTO;
 import com.nhsbsa.scenariogenerator.model.ScenarioResponseDTO;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.MockMvc;
@@ -14,6 +14,7 @@ import java.util.Map;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+
 
 public class ControllerHelper {
 
@@ -69,7 +70,7 @@ public class ControllerHelper {
                             .content(content))
                     .andReturn();
         } catch (Exception e) {
-            return null; // Or handle gracefully
+            throw new RuntimeException(e);
         }
     }
 

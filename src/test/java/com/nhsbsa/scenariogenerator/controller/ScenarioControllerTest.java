@@ -1,6 +1,7 @@
 package com.nhsbsa.scenariogenerator.controller;
 
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import com.nhsbsa.scenariogenerator.model.Scenario;
 import com.nhsbsa.scenariogenerator.model.ScenarioRequestDTO;
 import com.nhsbsa.scenariogenerator.model.ScenarioResponseDTO;
